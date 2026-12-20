@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NK Choudhary Solar Energy Private Limited | Rooftop &amp; Commercial Solar in Chhattisgarh</title>
+  <meta name="description" content="NK Choudhary Solar Energy Private Limited — Residential, Commercial, Industrial, On-Grid, Off-Grid &amp; Hybrid solar solutions in Mahasamund, Chhattisgarh. CIN: U35105CT2025PTC019058." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .hero-gradient {
+      background: linear-gradient(135deg, #0b162c 0%, #102446 55%, #16335e 100%);
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-400 selection:text-slate-900">
+
+  <!-- HEADER -->
+  <header id="siteHeader" class="sticky top-0 z-40 bg-slate-950/95 backdrop-blur border-b border-slate-800 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand Area: Sun Logo is a standalone button for 5-click analytics -->
+      <div class="flex items-center gap-3 min-w-0">
+        <button
+          type="button"
+          id="sunLogoBtn"
+          aria-label="Sun Logo"
+          title="NK Choudhary Solar Energy"
+          class="flex-shrink-0 w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center shadow-lg shadow-amber-500/20 hover:scale-105 active:scale-95 transition cursor-pointer focus:outline-none touch-manipulation"
+        >
+          <svg class="w-6 h-6 text-slate-950 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4" />
+            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
+          </svg>
+        </button>
+        <div class="min-w-0 cursor-pointer" onclick="showView('home')">
+          <div id="headerBrandName" class="font-bold text-sm sm:text-base tracking-tight truncate">NK Choudhary Solar Energy</div>
+          <div class="text-[11px] text-amber-300/90 truncate">Clean Energy &amp; Rooftop Experts</div>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-200">
+        <a href="#home" onclick="showView('home')" class="hover:text-amber-400 transition">Home</a>
+        <a href="#services" onclick="showView('home', 'services')" class="hover:text-amber-400 transition">Services</a>
+        <a href="#plans" onclick="showView('home', 'plans')" class="hover:text-amber-400 transition">Plans</a>
+        <a href="#gallery" onclick="showView('home', 'gallery')" class="hover:text-amber-400 transition">Gallery</a>
+        <a href="#estimator" onclick="showView('home', 'estimator')" class="hover:text-amber-400 transition">Savings Calculator</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <button
+        type="button"
+        onclick="showView('quote')"
+        class="flex-shrink-0 bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold text-xs sm:text-sm px-4 py-2 rounded-full shadow-md shadow-amber-500/20 transition cursor-pointer"
+      >
+        Get Free Quote
+      </button>
+    </div>
+
+    <!-- Mobile Quick Nav -->
+    <div class="md:hidden border-t border-slate-800/80 bg-slate-900/90">
+      <div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-around text-xs font-medium text-slate-200">
+        <button type="button" onclick="showView('home')" class="hover:text-amber-400">Home</button>
+        <button type="button" onclick="showView('home', 'services')" class="hover:text-amber-400">Services</button>
+        <button type="button" onclick="showView('home', 'plans')" class="hover:text-amber-400">Plans</button>
+        <button type="button" onclick="showView('home', 'gallery')" class="hover:text-amber-400">Gallery</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HOME VIEW ==================== -->
+  <main id="homeView">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-gradient text-white relative overflow-hidden">
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-amber-400/10 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute bottom-0 -left-24 w-80 h-80 bg-sky-400/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 relative z-10 grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-300 text-xs font-semibold">
+            <span>Registered Solar Company</span>
+            <span class="w-1 h-1 rounded-full bg-amber-300"></span>
+            <span id="heroCinBadge">CIN: U35105CT2025PTC019058</span>
+          </div>
+
+          <h1 id="heroHeadline" class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+            Power Your Home &amp; Business with <span class="text-amber-400">Clean Solar Energy</span>
+          </h1>
+
+          <p id="heroSubtext" class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Cut electricity bills by up to 90% with durable On-Grid, Off-Grid &amp; Hybrid solar rooftop installations across Mahasamund, Chhattisgarh and nearby regions.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <button
+              type="button"
+              onclick="showView('quote')"
+              class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold px-6 py-3 rounded-xl shadow-lg shadow-amber-500/20 transition cursor-pointer"
+            >
+              Get Free Site Assessment
+            </button>
+            <a
+              id="heroWhatsappLink"
+              href="https://api.whatsapp.com/send?phone=919753545921&text=Hello%20NK%20Choudhary%20Solar%20Energy%2C%20I%20want%20details%20about%20solar%20installation."
+              target="_blank"
+              rel="noopener noreferrer"
+              onclick="trackEvent('whatsappClicks')"
+              class="bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-5 py-3 rounded-xl transition inline-flex items-center gap-2"
+            >
+              <span>WhatsApp Us</span>
+            </a>
+            <a
+              id="heroCallLink"
+              href="tel:+919753545921"
+              onclick="trackEvent('callClicks')"
+              class="glass-card hover:bg-white/15 text-white font-semibold px-5 py-3 rounded-xl transition"
+            >
+              Call Now
+            </a>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4">
+            <div class="glass-card rounded-xl p-3">
+              <div class="text-amber-300 font-bold text-lg">25 Yrs</div>
+              <div class="text-xs text-slate-300">Panel Warranty</div>
+            </div>
+            <div class="glass-card rounded-xl p-3">
+              <div class="text-amber-300 font-bold text-lg">Up to 90%</div>
+              <div class="text-xs text-slate-300">Bill Reduction</div>
+            </div>
+            <div class="glass-card rounded-xl p-3">
+              <div class="text-amber-300 font-bold text-lg">End-to-End</div>
+              <div class="text-xs text-slate-300">Net Metering Help</div>
+            </div>
+            <div class="glass-card rounded-xl p-3">
+              <div class="text-amber-300 font-bold text-lg">Pvt. Ltd.</div>
+              <div class="text-xs text-slate-300">Trusted &amp; Verified</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/15">
+            <img
+              src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1000&q=80"
+              alt="Solar panels under bright sky"
+              class="w-full h-72 sm:h-96 object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent flex items-end p-5">
+              <div>
+                <div class="text-amber-300 text-xs font-semibold uppercase tracking-wider">Mahasamund, Chhattisgarh</div>
+                <div class="text-white font-bold text-lg">NK Choudhary Solar Energy Pvt. Ltd.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES GRID -->
+    <section id="services" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-amber-600 font-semibold text-sm uppercase tracking-wider">Our Solutions</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-1">Solar Systems for Every Need</h2>
+        <p class="text-slate-600 mt-3">From home rooftops to high-load commercial and industrial units, we design reliable systems tailored to your load profile.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
+          <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center font-bold mb-4">01</div>
+          <h3 class="font-bold text-lg text-slate-900">Residential Solar</h3>
+          <p class="text-slate-600 text-sm mt-2">Custom rooftop solar systems for homes, villas, and farmhouses to slash monthly electricity bills.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
+          <div class="w-11 h-11 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center font-bold mb-4">02</div>
+          <h3 class="font-bold text-lg text-slate-900">Commercial Solar</h3>
+          <p class="text-slate-600 text-sm mt-2">High-ROI solar setups for shops, schools, hospitals, offices, petrol pumps, and warehouses.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
+          <div class="w-11 h-11 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold mb-4">03</div>
+          <h3 class="font-bold text-lg text-slate-900">Industrial Solar</h3>
+          <p class="text-slate-600 text-sm mt-2">Heavy-duty ground-mounted and shed-mounted solar plants for rice mills, factories, and cold storage.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
+          <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center font-bold mb-4">04</div>
+          <h3 class="font-bold text-lg text-slate-900">On-Grid Systems</h3>
+          <p class="text-slate-600 text-sm mt-2">Grid-tied solar with net metering so excess daytime generation offsets your nighttime consumption.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
+          <div class="w-11 h-11 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center font-bold mb-4">05</div>
+          <h3 class="font-bold text-lg text-slate-900">Off-Grid Systems</h3>
+          <p class="text-slate-600 text-sm mt-2">Battery-backed solar systems designed for uninterrupted power in areas with frequent outages.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
+          <div class="w-11 h-11 rounded-xl bg-purple-100 text-purple-600 flex items-center justify-center font-bold mb-4">06</div>
+          <h3 class="font-bold text-lg text-slate-900">Hybrid Systems</h3>
+          <p class="text-slate-600 text-sm mt-2">Best of both worlds: grid synchronization with net metering plus dedicated battery backup security.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SOLAR SAVINGS ESTIMATOR -->
+    <section id="estimator" class="py-16 bg-slate-900 text-white">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <span class="text-amber-400 font-semibold text-sm uppercase tracking-wider">Interactive Tool</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold mt-1">Solar Savings &amp; System Estimator</h2>
+          <p class="text-slate-300 mt-2 text-sm sm:text-base">Slide to your average monthly electricity bill to estimate recommended system size and savings.</p>
+        </div>
+
+        <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6 sm:p-8 shadow-xl">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <label for="billSlider" class="font-semibold text-slate-200">Average Monthly Electricity Bill:</label>
+            <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">₹<span id="billValue">3,000</span> / month</div>
+          </div>
+
+          <input
+            id="billSlider"
+            type="range"
+            min="1000"
+            max="25000"
+            step="500"
+            value="3000"
+            oninput="updateEstimator(this.value)"
+            class="w-full accent-amber-400 h-2 bg-slate-700 rounded-lg cursor-pointer"
+          />
+          <div class="flex justify-between text-xs text-slate-400 mt-2">
+            <span>₹1,000</span>
+            <span>₹10,000</span>
+            <span>₹25,000+</span>
+          </div>
+
+          <div class="grid sm:grid-cols-3 gap-4 mt-8">
+            <div class="bg-slate-900/90 border border-slate-700 rounded-xl p-4 text-center">
+              <div class="text-xs text-slate-400 uppercase tracking-wider">Recommended Capacity</div>
+              <div id="estCapacity" class="text-2xl font-extrabold text-white mt-1">3 kW</div>
+              <div id="estRoof" class="text-xs text-slate-400 mt-1">~270–300 sq.ft. roof</div>
+            </div>
+            <div class="bg-slate-900/90 border border-slate-700 rounded-xl p-4 text-center">
+              <div class="text-xs text-slate-400 uppercase tracking-wider">Est. Monthly Savings</div>
+              <div id="estMonthlySavings" class="text-2xl font-extrabold text-emerald-400 mt-1">₹2,550</div>
+              <div class="text-xs text-slate-400 mt-1">~85% bill reduction</div>
+            </div>
+            <div class="bg-slate-900/90 border border-slate-700 rounded-xl p-4 text-center">
+              <div class="text-xs text-slate-400 uppercase tracking-wider">Est. Yearly Savings</div>
+              <div id="estYearlySavings" class="text-2xl font-extrabold text-amber-400 mt-1">₹30,600</div>
+              <div id="estGeneration" class="text-xs text-slate-400 mt-1">~360 units/month</div>
+            </div>
+          </div>
+
+          <div class="mt-6 text-center">
+            <button
+              type="button"
+              onclick="showView('quote')"
+              class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold px-6 py-3 rounded-xl transition cursor-pointer"
+            >
+              Get Exact Price for This Size
+            </button>
+            <p class="text-[11px] text-slate-400 mt-3">*Estimates are approximate and vary based on tariff, shading, roof orientation, and panel efficiency.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STANDALONE VISUAL GALLERY -->
+    <section id="gallery" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-amber-600 font-semibold text-sm uppercase tracking-wider">Visual Showcase</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-1">Solar Power in Action</h2>
+        <p class="text-slate-600 mt-3">High-efficiency panels, durable mounting structures, and clean installations built for Indian weather.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="rounded-2xl overflow-hidden shadow-sm border border-slate-200 group">
+          <img
+            src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=900&q=80"
+            alt="Residential rooftop solar panels"
+            class="w-full h-56 object-cover group-hover:scale-105 transition duration-500"
+          />
+          <div class="p-4 bg-white">
+            <div class="font-bold text-slate-900 text-sm">Modern Rooftop Arrays</div>
+            <div class="text-xs text-slate-500 mt-0.5">Clean aesthetic &amp; strong galvanized structure</div>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-sm border border-slate-200 group">
+          <img
+            src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=900&q=80"
+            alt="Commercial solar farm installation"
+            class="w-full h-56 object-cover group-hover:scale-105 transition duration-500"
+          />
+          <div class="p-4 bg-white">
+            <div class="font-bold text-slate-900 text-sm">Commercial &amp; Industrial Scale</div>
+            <div class="text-xs text-slate-500 mt-0.5">High-yield generation for heavy daytime loads</div>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-sm border border-slate-200 group sm:col-span-2 lg:col-span-1">
+          <img
+            src="https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?auto=format&fit=crop&w=900&q=80"
+            alt="Solar panel technician inspection"
+            class="w-full h-56 object-cover group-hover:scale-105 transition duration-500"
+          />
+          <div class="p-4 bg-white">
+            <div class="font-bold text-slate-900 text-sm">Expert Installation &amp; Support</div>
+            <div class="text-xs text-slate-500 mt-0.5">Safe wiring, earthing, and lightning protection</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAILED 3-TIER SOLAR PLANS (NO IMAGES INSIDE CARDS) -->
+    <section id="plans" class="py-16 sm:py-20 bg-slate-100 border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-amber-600 font-semibold text-sm uppercase tracking-wider">Solar Packages</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-1">Detailed Solar Plans</h2>
+          <p class="text-slate-600 mt-3">Choose a package matched to your monthly bill and roof size. Contact us for exact site-based pricing.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-7 items-stretch">
+          <!-- Plan 1 -->
+          <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm flex flex-col">
+            <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Starter Home</div>
+            <h3 class="text-2xl font-extrabold text-slate-900 mt-1">2 kW – 3 kW On-Grid</h3>
+            <p class="text-sm text-slate-600 mt-2">Ideal for small to medium families with monthly bills around ₹1,500 – ₹3,500.</p>
+            <div class="my-5 border-t border-slate-100 pt-5 space-y-3 text-sm text-slate-700 flex-1">
+              <div class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Daily Output:</strong> ~8 to 12 units/day</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Roof Area Needed:</strong> ~200 – 300 sq.ft.</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Panels:</strong> High-efficiency Mono PERC / Bifacial options</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Inverter:</strong> Grid-tie MPPT inverter with monitoring</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Structure:</strong> Hot-dip galvanized elevated mounting</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Safety Kit:</strong> ACDB, DCDB, earthing &amp; lightning arrestor</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Documentation:</strong> Complete net metering support</span></div>
+            </div>
+            <button
+              type="button"
+              onclick="selectPlanAndQuote('2 kW - 3 kW On-Grid Home')"
+              class="w-full py-3 rounded-xl font-bold border-2 border-slate-900 text-slate-900 hover:bg-slate-900 hover:text-white transition cursor-pointer"
+            >
+              Request Price &amp; Quote
+            </button>
+          </div>
+
+          <!-- Plan 2 (Featured) -->
+          <div class="bg-slate-900 text-white rounded-2xl p-7 border-2 border-amber-400 shadow-xl flex flex-col relative">
+            <span class="absolute -top-3 right-6 bg-amber-400 text-slate-950 text-xs font-extrabold px-3 py-1 rounded-full uppercase">Most Popular</span>
+            <div class="text-xs font-bold uppercase tracking-wider text-amber-300">Large Home / Villa</div>
+            <h3 class="text-2xl font-extrabold mt-1">5 kW – 10 kW On-Grid / Hybrid</h3>
+            <p class="text-sm text-slate-300 mt-2">Built for homes with ACs, EV chargers, water pumps &amp; bills of ₹4,500 – ₹10,000+.</p>
+            <div class="my-5 border-t border-slate-800 pt-5 space-y-3 text-sm text-slate-200 flex-1">
+              <div class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span><strong>Daily Output:</strong> ~20 to 40 units/day</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span><strong>Roof Area Needed:</strong> ~500 – 950 sq.ft.</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span><strong>Panels:</strong> Tier-1 Bifacial / TOPCon modules (25-yr output warranty)</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span><strong>Inverter:</strong> 3-Phase smart inverter with Wi-Fi app tracking</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span><strong>Battery Option:</strong> Upgradeable to Lithium / Tubular backup (Hybrid)</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span><strong>Protection:</strong> Surge protection, dual earthing &amp; heavy-gauge cabling</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-amber-400 font-bold">✓</span><span><strong>Service:</strong> Priority installation &amp; net-metering coordination</span></div>
+            </div>
+            <button
+              type="button"
+              onclick="selectPlanAndQuote('5 kW - 10 kW On-Grid / Hybrid')"
+              class="w-full py-3 rounded-xl font-bold bg-amber-400 hover:bg-amber-300 text-slate-950 transition cursor-pointer"
+            >
+              Request Price &amp; Quote
+            </button>
+          </div>
+
+          <!-- Plan 3 -->
+          <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm flex flex-col">
+            <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Commercial &amp; Industrial</div>
+            <h3 class="text-2xl font-extrabold text-slate-900 mt-1">15 kW+ Custom Plant</h3>
+            <p class="text-sm text-slate-600 mt-2">High-capacity solar solutions for factories, rice mills, schools, hospitals &amp; shops.</p>
+            <div class="my-5 border-t border-slate-100 pt-5 space-y-3 text-sm text-slate-700 flex-1">
+              <div class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Daily Output:</strong> 60 to 400+ units/day (scalable)</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Mounting Options:</strong> RCC roof, tin-shed, or ground-mount</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Engineering:</strong> Full load audit, shading analysis &amp; SLD design</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Inverter:</strong> Commercial string inverters with remote diagnostics</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Tax &amp; ROI:</strong> Fast payback &amp; accelerated depreciation eligible</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Compliance:</strong> Safety approvals &amp; electrical inspection support</span></div>
+              <div class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span><span><strong>Maintenance:</strong> Optional annual O&amp;M &amp; cleaning schedule</span></div>
+            </div>
+            <button
+              type="button"
+              onclick="selectPlanAndQuote('15 kW+ Commercial / Industrial')"
+              class="w-full py-3 rounded-xl font-bold border-2 border-slate-900 text-slate-900 hover:bg-slate-900 hover:text-white transition cursor-pointer"
+            >
+              Schedule Site Visit
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM & DIRECT CONNECT STRIP -->
+    <section class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 rounded-2xl p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="space-y-2 text-center md:text-left">
+          <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">See Our Latest Updates on Instagram</h3>
+          <p class="text-slate-600 text-sm sm:text-base">Follow <strong>@nkchoudhary_solar_energy</strong> for project highlights, solar tips, and customer installations.</p>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <a
+            id="ctaInstagramLink"
+            href="https://www.instagram.com/nkchoudhary_solar_energy"
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick="trackEvent('instagramClicks')"
+            class="bg-gradient-to-r from-pink-600 to-purple-600 hover:opacity-95 text-white font-semibold px-6 py-3 rounded-xl shadow transition"
+          >
+            Follow on Instagram
+          </a>
+          <a
+            id="ctaWhatsappLink"
+            href="https://api.whatsapp.com/send?phone=919753545921&text=Hello%20NK%20Choudhary%20Solar%20Energy%2C%20I%20want%20to%20book%20a%20solar%20consultation."
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick="trackEvent('whatsappClicks')"
+            class="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-6 py-3 rounded-xl shadow transition"
+          >
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== DEDICATED QUOTE VIEW ==================== -->
+  <section id="quoteView" class="hidden py-12 sm:py-16 bg-slate-50 min-h-[75vh]">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <button
+        type="button"
+        onclick="showView('home')"
+        class="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-slate-900 mb-6 cursor-pointer"
+      >
+        ← Back to Website
+      </button>
+
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 sm:p-8">
+        <div class="mb-6">
+          <span class="text-amber-600 font-semibold text-xs uppercase tracking-wider">Free Consultation</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Get Your Custom Solar Quote</h2>
+          <p class="text-slate-600 text-sm mt-2">Share your basic details below. Your quote summary opens directly in WhatsApp for instant response.</p>
+        </div>
+
+        <form id="quoteForm" onsubmit="handleQuoteSubmit(event)" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="custName" class="block text-sm font-semibold text-slate-700 mb-1">Full Name *</label>
+              <input id="custName" type="text" required placeholder="Enter your name" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-amber-400 focus:border-amber-400 outline-none" />
+            </div>
+            <div>
+              <label for="custPhone" class="block text-sm font-semibold text-slate-700 mb-1">Mobile Number *</label>
+              <input id="custPhone" type="tel" required placeholder="e.g. 9876543210" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-amber-400 focus:border-amber-400 outline-none" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="custCity" class="block text-sm font-semibold text-slate-700 mb-1">City / Village *</label>
+              <input id="custCity" type="text" required placeholder="e.g. Bhanwarpur, Mahasamund" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-amber-400 focus:border-amber-400 outline-none" />
+            </div>
+            <div>
+              <label for="custProperty" class="block text-sm font-semibold text-slate-700 mb-1">Property Type</label>
+              <select id="custProperty" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-amber-400 outline-none bg-white">
+                <option value="Residential Home">Residential Home</option>
+                <option value="Commercial Shop / Office">Commercial Shop / Office</option>
+                <option value="Industrial / Factory / Mill">Industrial / Factory / Mill</option>
+                <option value="Farm / Agricultural">Farm / Agricultural</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="custBill" class="block text-sm font-semibold text-slate-700 mb-1">Average Monthly Bill (₹) *</label>
+              <input id="custBill" type="number" required min="500" placeholder="e.g. 3000" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-amber-400 focus:border-amber-400 outline-none" />
+            </div>
+            <div>
+              <label for="custSystem" class="block text-sm font-semibold text-slate-700 mb-1">Preferred System</label>
+              <select id="custSystem" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-amber-400 outline-none bg-white">
+                <option value="Not Sure (Need Recommendation)">Not Sure (Need Recommendation)</option>
+                <option value="2 kW - 3 kW On-Grid Home">2 kW – 3 kW On-Grid Home</option>
+                <option value="5 kW - 10 kW On-Grid / Hybrid">5 kW – 10 kW On-Grid / Hybrid</option>
+                <option value="Off-Grid (With Battery Backup)">Off-Grid (With Battery Backup)</option>
+                <option value="15 kW+ Commercial / Industrial">15 kW+ Commercial / Industrial</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="custNotes" class="block text-sm font-semibold text-slate-700 mb-1">Additional Notes (Optional)</label>
+            <textarea id="custNotes" rows="3" placeholder="Roof type (RCC/tin shed), preferred call time, or any questions..." class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-amber-400 focus:border-amber-400 outline-none"></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold py-3.5 rounded-xl shadow-md transition cursor-pointer"
+          >
+            Generate Quote Summary &amp; Send on WhatsApp
+          </button>
+        </form>
+
+        <!-- Confirmation Summary -->
+        <div id="quoteConfirmation" class="hidden mt-6 p-5 rounded-xl bg-emerald-50 border border-emerald-200">
+          <div class="font-bold text-emerald-900 text-lg">Inquiry Ready!</div>
+          <p class="text-sm text-emerald-800 mt-1">Click below to send your details directly to our WhatsApp team:</p>
+          <pre id="quoteSummaryText" class="mt-3 p-3 rounded-lg bg-white border border-emerald-100 text-xs text-slate-700 whitespace-pre-wrap font-sans"></pre>
+          <a
+            id="quoteWhatsappBtn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick="trackEvent('whatsappClicks')"
+            class="mt-4 w-full inline-flex items-center justify-center bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-xl transition"
+          >
+            Send via WhatsApp Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DEDICATED ANALYTICS DASHBOARD VIEW (5-Click Sun Logo or #analytics, NO PASSWORD) ==================== -->
+  <section id="analyticsView" class="hidden min-h-screen bg-slate-950 text-white py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-slate-800">
+        <div>
+          <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Owner Dashboard</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Website Analytics &amp; Leads</h2>
+          <p class="text-xs text-slate-400 mt-1">Note: Analytics and quote records below are stored locally in this browser (localStorage).</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onclick="exportLeadsCSV()"
+            class="bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold px-4 py-2 rounded-xl transition cursor-pointer"
+          >
+            Export Leads CSV
+          </button>
+          <button
+            type="button"
+            onclick="resetAnalytics()"
+            class="bg-rose-600/90 hover:bg-rose-500 text-white text-sm font-semibold px-4 py-2 rounded-xl transition cursor-pointer"
+          >
+            Reset Analytics
+          </button>
+          <button
+            type="button"
+            onclick="showView('home')"
+            class="bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white text-sm font-semibold px-4 py-2 rounded-xl transition cursor-pointer"
+          >
+            ← Back to Website
+          </button>
+        </div>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 mt-8">
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+          <div class="text-xs text-slate-400 uppercase tracking-wider">Total Visits</div>
+          <div id="statVisits" class="text-3xl font-extrabold text-amber-400 mt-2">0</div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+          <div class="text-xs text-slate-400 uppercase tracking-wider">Quote Page Views</div>
+          <div id="statQuoteViews" class="text-3xl font-extrabold text-sky-400 mt-2">0</div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+          <div class="text-xs text-slate-400 uppercase tracking-wider">Quote Submissions</div>
+          <div id="statQuoteSubmits" class="text-3xl font-extrabold text-emerald-400 mt-2">0</div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+          <div class="text-xs text-slate-400 uppercase tracking-wider">WhatsApp Clicks</div>
+          <div id="statWhatsapp" class="text-3xl font-extrabold text-emerald-300 mt-2">0</div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+          <div class="text-xs text-slate-400 uppercase tracking-wider">Call Clicks</div>
+          <div id="statCalls" class="text-3xl font-extrabold text-indigo-300 mt-2">0</div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+          <div class="text-xs text-slate-400 uppercase tracking-wider">Instagram Clicks</div>
+          <div id="statInsta" class="text-3xl font-extrabold text-pink-400 mt-2">0</div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+          <div class="text-xs text-slate-400 uppercase tracking-wider">Estimator Uses</div>
+          <div id="statEstimator" class="text-3xl font-extrabold text-orange-300 mt-2">0</div>
+        </div>
+      </div>
+
+      <!-- Visual Breakdown Bars -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 mt-8">
+        <h3 class="font-bold text-lg mb-4">Interaction Breakdown</h3>
+        <div id="analyticsBars" class="space-y-4 text-sm"></div>
+      </div>
+
+      <!-- Recent Leads Table -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 mt-8 overflow-x-auto">
+        <h3 class="font-bold text-lg mb-4">Recent Quote Inquiries</h3>
+        <table class="w-full text-left text-sm min-w-[650px]">
+          <thead class="text-xs uppercase tracking-wider text-slate-400 border-b border-slate-800">
+            <tr>
+              <th class="py-3 pr-4">Name</th>
+              <th class="py-3 pr-4">Phone</th>
+              <th class="py-3 pr-4">City / Village</th>
+              <th class="py-3 pr-4">Bill (₹)</th>
+              <th class="py-3 pr-4">System</th>
+              <th class="py-3">Date &amp; Time</th>
+            </tr>
+          </thead>
+          <tbody id="leadsTableBody" class="divide-y divide-slate-800/70 text-slate-200">
+            <tr><td colspan="6" class="py-6 text-center text-slate-500">No inquiries recorded in this browser yet.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer id="siteFooter" class="bg-slate-950 text-slate-300 border-t border-slate-800 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-10 pb-10 border-b border-slate-800/80">
+      <div class="space-y-3">
+        <h3 id="footerCompanyName" class="text-white font-extrabold text-lg">NK Choudhary Solar Energy Private Limited</h3>
+        <p id="footerCin" class="text-xs text-amber-400 font-semibold">CIN: U35105CT2025PTC019058</p>
+        <p id="footerAddress" class="text-sm leading-relaxed text-slate-400">
+          Near of Anganbadi, Ward No-09, Jharband, Bhanwarpur (Bhanwarpur), Mahasamund – 493558, Chhattisgarh, India
+        </p>
+      </div>
+
+      <div class="space-y-3">
+        <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Connect With Us</div>
+        <div class="flex flex-col space-y-2.5 text-sm">
+          <a id="footerCallLink" href="tel:+919753545921" onclick="trackEvent('callClicks')" class="hover:text-amber-400 transition">Call: +91 9753545921</a>
+          <a id="footerWhatsappLink" href="https://api.whatsapp.com/send?phone=919753545921" target="_blank" rel="noopener noreferrer" onclick="trackEvent('whatsappClicks')" class="hover:text-emerald-400 transition">WhatsApp Chat</a>
+          <a id="footerInstagramLink" href="https://www.instagram.com/nkchoudhary_solar_energy" target="_blank" rel="noopener noreferrer" onclick="trackEvent('instagramClicks')" class="hover:text-pink-400 transition">Instagram</a>
+        </div>
+      </div>
+
+      <div class="space-y-3">
+        <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Quick Links</div>
+        <div class="flex flex-col space-y-2.5 text-sm items-start">
+          <button type="button" onclick="showView('home')" class="hover:text-amber-400 transition cursor-pointer">Home</button>
+          <button type="button" onclick="showView('home', 'plans')" class="hover:text-amber-400 transition cursor-pointer">Solar Plans</button>
+          <button type="button" onclick="showView('quote')" class="hover:text-amber-400 transition cursor-pointer">Get Free Quote</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 text-center text-xs text-slate-500">
+      <span id="copyrightTrigger" class="select-none cursor-default touch-manipulation inline-block py-1 px-2">© 2025 NK Choudhary Solar Energy Private Limited. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- ==================== HIDDEN OWNER EDIT & HTML EXPORT MODAL (5-Click Copyright or #owner-edit) ==================== -->
+  <div id="adminModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white text-slate-900 rounded-2xl max-w-lg w-full p-6 shadow-2xl max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-3 mb-4">
+        <h3 class="font-extrabold text-lg">Owner Site Editor</h3>
+        <button type="button" onclick="closeAdminModal()" class="text-slate-500 hover:text-slate-900 font-bold text-xl cursor-pointer">×</button>
+      </div>
+
+      <!-- Password Gate -->
+      <div id="adminLoginSection" class="space-y-3">
+        <label for="adminPasswordInput" class="block text-sm font-semibold text-slate-700">Enter Owner Password</label>
+        <input id="adminPasswordInput" type="password" placeholder="Password" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm outline-none focus:ring-2 focus:ring-amber-400" />
+        <p id="adminError" class="hidden text-xs text-rose-600 font-semibold">Incorrect password.</p>
+        <button type="button" onclick="unlockAdminModal()" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-2.5 rounded-xl cursor-pointer">Unlock Editor</button>
+      </div>
+
+      <!-- Edit Form -->
+      <div id="adminEditSection" class="hidden space-y-3 text-sm">
+        <div>
+          <label class="block font-semibold text-slate-700 mb-1">Phone Number (with +91)</label>
+          <input id="editPhone" type="text" class="w-full rounded-lg border border-slate-300 px-3 py-2" />
+        </div>
+        <div>
+          <label class="block font-semibold text-slate-700 mb-1">WhatsApp Number (digits only, e.g. 919753545921)</label>
+          <input id="editWhatsapp" type="text" class="w-full rounded-lg border border-slate-300 px-3 py-2" />
+        </div>
+        <div>
+          <label class="block font-semibold text-slate-700 mb-1">Instagram URL</label>
+          <input id="editInstagram" type="text" class="w-full rounded-lg border border-slate-300 px-3 py-2" />
+        </div>
+        <div>
+          <label class="block font-semibold text-slate-700 mb-1">CIN Number</label>
+          <input id="editCin" type="text" class="w-full rounded-lg border border-slate-300 px-3 py-2" />
+        </div>
+        <div>
+          <label class="block font-semibold text-slate-700 mb-1">Office Address</label>
+          <textarea id="editAddress" rows="2" class="w-full rounded-lg border border-slate-300 px-3 py-2"></textarea>
+        </div>
+        <div>
+          <label class="block font-semibold text-slate-700 mb-1">Hero Subtext</label>
+          <textarea id="editSubtext" rows="2" class="w-full rounded-lg border border-slate-300 px-3 py-2"></textarea>
+        </div>
+        <div class="pt-2 border-t border-slate-200">
+          <label class="block font-semibold text-slate-700 mb-1">Change Password (optional)</label>
+          <input id="editNewPassword" type="text" placeholder="Leave blank to keep current" class="w-full rounded-lg border border-slate-300 px-3 py-2" />
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2 pt-3">
+          <button type="button" onclick="applyAdminChanges()" class="flex-1 bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold py-2.5 rounded-xl cursor-pointer">Apply Preview</button>
+          <button type="button" onclick="downloadUpdatedHTML()" class="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-2.5 rounded-xl cursor-pointer">Download Updated index.html</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script>
+    const DEFAULT_CONFIG = {
+      phone: '+91 9753545921',
+      whatsapp: '919753545921',
+      instagram: 'https://www.instagram.com/nkchoudhary_solar_energy',
+      cin: 'U35105CT2025PTC019058',
+      address: 'Near of Anganbadi, Ward No-09, Jharband, Bhanwarpur (Bhanwarpur), Mahasamund – 493558, Chhattisgarh, India',
+      subtext: 'Cut electricity bills by up to 90% with durable On-Grid, Off-Grid & Hybrid solar rooftop installations across Mahasamund, Chhattisgarh and nearby regions.'
+    };
+
+    const STATS_KEY = 'nk_solar_analytics_v1';
+    const LEADS_KEY = 'nk_solar_leads_v1';
+    const PASS_KEY = 'nk_solar_admin_pass_v1';
+
+    let estimatorTracked = false;
+
+    function getStats() {
+      try {
+        return JSON.parse(localStorage.getItem(STATS_KEY)) || {
+          visits: 0,
+          quoteViews: 0,
+          quoteSubmits: 0,
+          whatsappClicks: 0,
+          callClicks: 0,
+          instagramClicks: 0,
+          estimatorUses: 0
+        };
+      } catch (e) {
+        return { visits: 0, quoteViews: 0, quoteSubmits: 0, whatsappClicks: 0, callClicks: 0, instagramClicks: 0, estimatorUses: 0 };
+      }
+    }
+
+    function saveStats(stats) {
+      try {
+        localStorage.setItem(STATS_KEY, JSON.stringify(stats));
+      } catch (e) {}
+    }
+
+    function trackEvent(key) {
+      const stats = getStats();
+      stats[key] = (stats[key] || 0) + 1;
+      saveStats(stats);
+    }
+
+    function getLeads() {
+      try {
+        return JSON.parse(localStorage.getItem(LEADS_KEY)) || [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveLeads(leads) {
+      try {
+        localStorage.setItem(LEADS_KEY, JSON.stringify(leads));
+      } catch (e) {}
+    }
+
+    function showView(view, sectionId) {
+      const header = document.getElementById('siteHeader');
+      const homeView = document.getElementById('homeView');
+      const quoteView = document.getElementById('quoteView');
+      const analyticsView = document.getElementById('analyticsView');
+      const footer = document.getElementById('siteFooter');
+
+      homeView.classList.add('hidden');
+      quoteView.classList.add('hidden');
+      analyticsView.classList.add('hidden');
+
+      if (view === 'home') {
+        header.classList.remove('hidden');
+        homeView.classList.remove('hidden');
+        footer.classList.remove('hidden');
+        if (location.hash === '#analytics' || location.hash === '#owner-edit') {
+          history.replaceState(null, '', location.pathname + location.search);
+        }
+        if (sectionId) {
+          setTimeout(() => {
+            const el = document.getElementById(sectionId);
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+          }, 50);
+        } else {
+          window.scrollTo(0, 0);
+        }
+      } else if (view === 'quote') {
+        header.classList.remove('hidden');
+        quoteView.classList.remove('hidden');
+        footer.classList.remove('hidden');
+        trackEvent('quoteViews');
+        window.scrollTo(0, 0);
+      } else if (view === 'analytics') {
+        header.classList.add('hidden');
+        footer.classList.add('hidden');
+        analyticsView.classList.remove('hidden');
+        renderAnalyticsDashboard();
+        window.scrollTo(0, 0);
+      }
+    }
+
+    function selectPlanAndQuote(planName) {
+      showView('quote');
+      const select = document.getElementById('custSystem');
+      if (select) select.value = planName;
+    }
+
+    function updateEstimator(bill) {
+      bill = Number(bill);
+      if (!estimatorTracked) {
+        trackEvent('estimatorUses');
+        estimatorTracked = true;
+      }
+      document.getElementById('billValue').textContent = bill.toLocaleString('en-IN');
+
+      const estUnits = Math.round(bill / 8);
+      const capacity = Math.max(1, Math.round(estUnits / 120));
+      const roofMin = capacity * 90;
+      const roofMax = capacity * 100;
+      const monthlySavings = Math.round(bill * 0.85);
+      const yearlySavings = monthlySavings * 12;
+
+      document.getElementById('estCapacity').textContent = capacity + ' kW';
+      document.getElementById('estRoof').textContent = `~${roofMin}–${roofMax} sq.ft. roof`;
+      document.getElementById('estMonthlySavings').textContent = '₹' + monthlySavings.toLocaleString('en-IN');
+      document.getElementById('estYearlySavings').textContent = '₹' + yearlySavings.toLocaleString('en-IN');
+      document.getElementById('estGeneration').textContent = `~${capacity * 120} units/month`;
+    }
+
+    function handleQuoteSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      const city = document.getElementById('custCity').value.trim();
+      const property = document.getElementById('custProperty').value;
+      const bill = document.getElementById('custBill').value.trim();
+      const system = document.getElementById('custSystem').value;
+      const notes = document.getElementById('custNotes').value.trim();
+
+      const summary =
+        `Hello NK Choudhary Solar Energy,%0A` +
+        `*New Solar Quote Request*%0A` +
+        `Name: ${encodeURIComponent(name)}%0A` +
+        `Phone: ${encodeURIComponent(phone)}%0A` +
+        `City/Village: ${encodeURIComponent(city)}%0A` +
+        `Property: ${encodeURIComponent(property)}%0A` +
+        `Monthly Bill: ₹${encodeURIComponent(bill)}%0A` +
+        `Preferred System: ${encodeURIComponent(system)}` +
+        (notes ? `%0ANotes: ${encodeURIComponent(notes)}` : '');
+
+      const readableSummary =
+        `Name: ${name}\nPhone: ${phone}\nCity/Village: ${city}\nProperty: ${property}\nMonthly Bill: ₹${bill}\nPreferred System: ${system}` +
+        (notes ? `\nNotes: ${notes}` : '');
+
+      document.getElementById('quoteSummaryText').textContent = readableSummary;
+      document.getElementById('quoteWhatsappBtn').href =
+        `https://api.whatsapp.com/send?phone=${DEFAULT_CONFIG.whatsapp}&text=${summary}`;
+      document.getElementById('quoteConfirmation').classList.remove('hidden');
+
+      trackEvent('quoteSubmits');
+      const leads = getLeads();
+      leads.unshift({
+        name,
+        phone,
+        city,
+        bill,
+        system,
+        time: new Date().toLocaleString('en-IN')
+      });
+      saveLeads(leads);
+    }
+
+    function renderAnalyticsDashboard() {
+      const s = getStats();
+      document.getElementById('statVisits').textContent = s.visits || 0;
+      document.getElementById('statQuoteViews').textContent = s.quoteViews || 0;
+      document.getElementById('statQuoteSubmits').textContent = s.quoteSubmits || 0;
+      document.getElementById('statWhatsapp').textContent = s.whatsappClicks || 0;
+      document.getElementById('statCalls').textContent = s.callClicks || 0;
+      document.getElementById('statInsta').textContent = s.instagramClicks || 0;
+      document.getElementById('statEstimator').textContent = s.estimatorUses || 0;
+
+      const items = [
+        { label: 'Visits', value: s.visits || 0, color: 'bg-amber-400' },
+        { label: 'Quote Page Views', value: s.quoteViews || 0, color: 'bg-sky-400' },
+        { label: 'Quote Submissions', value: s.quoteSubmits || 0, color: 'bg-emerald-400' },
+        { label: 'WhatsApp Clicks', value: s.whatsappClicks || 0, color: 'bg-emerald-500' },
+        { label: 'Call Clicks', value: s.callClicks || 0, color: 'bg-indigo-400' },
+        { label: 'Instagram Clicks', value: s.instagramClicks || 0, color: 'bg-pink-400' },
+        { label: 'Estimator Uses', value: s.estimatorUses || 0, color: 'bg-orange-400' }
+      ];
+      const maxVal = Math.max(1, ...items.map(i => i.value));
+      document.getElementById('analyticsBars').innerHTML = items.map(item => {
+        const pct = Math.round((item.value / maxVal) * 100);
+        return `
+          <div>
+            <div class="flex justify-between text-xs mb-1">
+              <span class="text-slate-300 font-medium">${item.label}</span>
+              <span class="text-slate-400 font-bold">${item.value}</span>
+            </div>
+            <div class="w-full bg-slate-800 h-2.5 rounded-full overflow-hidden">
+              <div class="${item.color} h-full rounded-full transition-all" style="width:${pct}%"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const leads = getLeads();
+      const tbody = document.getElementById('leadsTableBody');
+      if (leads.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="6" class="py-6 text-center text-slate-500">No inquiries recorded in this browser yet.</td></tr>`;
+      } else {
+        tbody.innerHTML = leads.map(l => `
+          <tr>
+            <td class="py-3 pr-4 font-semibold text-white">${l.name}</td>
+            <td class="py-3 pr-4">${l.phone}</td>
+            <td class="py-3 pr-4">${l.city}</td>
+            <td class="py-3 pr-4">₹${l.bill}</td>
+            <td class="py-3 pr-4">${l.system}</td>
+            <td class="py-3 text-xs text-slate-400">${l.time}</td>
+          </tr>
+        `).join('');
+      }
+    }
+
+    function resetAnalytics() {
+      if (confirm('Reset all local analytics and quote history in this browser?')) {
+        try {
+          localStorage.removeItem(STATS_KEY);
+          localStorage.removeItem(LEADS_KEY);
+        } catch (e) {}
+        renderAnalyticsDashboard();
+      }
+    }
+
+    function exportLeadsCSV() {
+      const leads = getLeads();
+      if (leads.length === 0) {
+        alert('No leads to export yet.');
+        return;
+      }
+      const header = ['Name', 'Phone', 'City/Village', 'Monthly Bill', 'System', 'Date & Time'];
+      const rows = leads.map(l => [l.name, l.phone, l.city, l.bill, l.system, l.time]);
+      const csv = [header, ...rows]
+        .map(r => r.map(v => `"${String(v).replace(/"/g, '""')}"`).join(','))
+        .join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'nk_solar_leads.csv';
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function openAdminModal() {
+      document.getElementById('adminModal').classList.remove('hidden');
+      document.getElementById('adminLoginSection').classList.remove('hidden');
+      document.getElementById('adminEditSection').classList.add('hidden');
+      document.getElementById('adminPasswordInput').value = '';
+      document.getElementById('adminError').classList.add('hidden');
+    }
+
+    function closeAdminModal() {
+      document.getElementById('adminModal').classList.add('hidden');
+      if (location.hash === '#owner-edit') {
+        history.replaceState(null, '', location.pathname + location.search);
+      }
+    }
+
+    function unlockAdminModal() {
+      let savedPass = '1234';
+      try { savedPass = localStorage.getItem(PASS_KEY) || '1234'; } catch (e) {}
+      const entered = document.getElementById('adminPasswordInput').value;
+      if (entered === savedPass) {
+        document.getElementById('adminLoginSection').classList.add('hidden');
+        document.getElementById('adminEditSection').classList.remove('hidden');
+        document.getElementById('editPhone').value = DEFAULT_CONFIG.phone;
+        document.getElementById('editWhatsapp').value = DEFAULT_CONFIG.whatsapp;
+        document.getElementById('editInstagram').value = DEFAULT_CONFIG.instagram;
+        document.getElementById('editCin').value = DEFAULT_CONFIG.cin;
+        document.getElementById('editAddress').value = DEFAULT_CONFIG.address;
+        document.getElementById('editSubtext').value = DEFAULT_CONFIG.subtext;
+        document.getElementById('editNewPassword').value = '';
+      } else {
+        document.getElementById('adminError').classList.remove('hidden');
+      }
+    }
+
+    function applyAdminChanges() {
+      DEFAULT_CONFIG.phone = document.getElementById('editPhone').value.trim();
+      DEFAULT_CONFIG.whatsapp = document.getElementById('editWhatsapp').value.replace(/\D/g, '');
+      DEFAULT_CONFIG.instagram = document.getElementById('editInstagram').value.trim();
+      DEFAULT_CONFIG.cin = document.getElementById('editCin').value.trim();
+      DEFAULT_CONFIG.address = document.getElementById('editAddress').value.trim();
+      DEFAULT_CONFIG.subtext = document.getElementById('editSubtext').value.trim();
+
+      const newPass = document.getElementById('editNewPassword').value.trim();
+      if (newPass) {
+        try { localStorage.setItem(PASS_KEY, newPass); } catch (e) {}
+      }
+
+      const cleanTel = DEFAULT_CONFIG.phone.replace(/\s+/g, '');
+      document.getElementById('heroCinBadge').textContent = 'CIN: ' + DEFAULT_CONFIG.cin;
+      document.getElementById('footerCin').textContent = 'CIN: ' + DEFAULT_CONFIG.cin;
+      document.getElementById('footerAddress').textContent = DEFAULT_CONFIG.address;
+      document.getElementById('heroSubtext').textContent = DEFAULT_CONFIG.subtext;
+
+      document.getElementById('heroCallLink').href = 'tel:' + cleanTel;
+      document.getElementById('footerCallLink').href = 'tel:' + cleanTel;
+      document.getElementById('footerCallLink').textContent = 'Call: ' + DEFAULT_CONFIG.phone;
+
+      document.getElementById('heroWhatsappLink').href = `https://api.whatsapp.com/send?phone=${DEFAULT_CONFIG.whatsapp}&text=Hello%20NK%20Choudhary%20Solar%20Energy`;
+      document.getElementById('ctaWhatsappLink').href = `https://api.whatsapp.com/send?phone=${DEFAULT_CONFIG.whatsapp}&text=Hello%20NK%20Choudhary%20Solar%20Energy`;
+      document.getElementById('footerWhatsappLink').href = `https://api.whatsapp.com/send?phone=${DEFAULT_CONFIG.whatsapp}`;
+
+      document.getElementById('ctaInstagramLink').href = DEFAULT_CONFIG.instagram;
+      document.getElementById('footerInstagramLink').href = DEFAULT_CONFIG.instagram;
+
+      alert('Changes applied to preview! Click "Download Updated index.html" to save permanently.');
+    }
+
+    function downloadUpdatedHTML() {
+      applyAdminChanges();
+      const htmlString = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const blob = new Blob([htmlString], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'index.html';
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    // Reliable 5-Tap + Hash Routing
+    function handleHashRoute() {
+      const h = (location.hash || '').toLowerCase();
+      if (h === '#analytics') {
+        showView('analytics');
+      } else if (h === '#owner-edit') {
+        openAdminModal();
+      }
+    }
+
+    function bindMultiTap(el, onTrigger) {
+      if (!el) return;
+      let count = 0;
+      let timer = null;
+      let lastPointerTime = 0;
+
+      const registerTap = (e) => {
+        const now = Date.now();
+        if (e.type === 'click' && now - lastPointerTime < 400) return;
+        if (e.type === 'pointerdown') lastPointerTime = now;
+
+        count += 1;
+        clearTimeout(timer);
+        timer = setTimeout(() => { count = 0; }, 2500);
+
+        if (count >= 5) {
+          count = 0;
+          clearTimeout(timer);
+          onTrigger();
+        }
+      };
+
+      el.addEventListener('pointerdown', registerTap, { passive: true });
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        registerTap(e);
+      });
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      bindMultiTap(document.getElementById('sunLogoBtn'), () => showView('analytics'));
+      bindMultiTap(document.getElementById('copyrightTrigger'), () => openAdminModal());
+      trackEvent('visits');
+      handleHashRoute();
+    });
+
+    window.addEventListener('hashchange', handleHashRoute);
+  </script>
+</body>
+</html>
